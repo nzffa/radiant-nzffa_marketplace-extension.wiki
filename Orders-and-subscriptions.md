@@ -1,4 +1,4 @@
-Radiant administrators can access the subscription system to edit Readers subscriptions. Readers can also access and edit their own subscription.
+Administrators can access the subscription system to edit Readers subscriptions. Readers can also access and edit their own subscription.
 
 A Subscription group is a group that Readers can subscribe to by paying an annual levy.
 
