@@ -2,6 +2,6 @@ The marketplace is a directory of "Company listings" that are reader updateable 
 
 The directory is searchable using keywords.
 
-Membership of the Marketplace group is required for the Reader to create their Company listing and Adverts. Subscription to the Marketplace group is via Casual membership or Full membership.
+Membership of the Marketplace group is required for the Reader to create their Company listing and Adverts. Subscription to the [Marketplace group](https://github.com/nzffa/radiant-nzffa_marketplace-extension/wiki/Marketplace-subscription) is via [Casual membership](https://github.com/nzffa/radiant-nzffa_marketplace-extension/wiki/Casual-membership) or [Full membership](https://github.com/nzffa/radiant-nzffa_marketplace-extension/wiki/Full-membership).
 
 An admin interface is provided where adverts and company listings can be edited or deleted.
