@@ -2,11 +2,11 @@ Casual membership includes subscription to the magazine only or subscribing to t
 
 ## Magazine subscription
 
-Magazine subscribers are not Full members of the organisation.
+[Magazine](https://github.com/nzffa/radiant-nzffa_marketplace-extension/wiki/Magazine-subscription) subscribers are not [Full members](https://github.com/nzffa/radiant-nzffa_marketplace-extension/wiki/Full-membership) of the organisation.
 
 ## Marketplace subscription
 
-A Reader can subscribe to the Marketplace group without becoming a Full member. The levies are:
+A Reader can subscribe to the [Marketplace](https://github.com/nzffa/radiant-nzffa_marketplace-extension/wiki/Marketplace-subscription) group without becoming a [Full member](https://github.com/nzffa/radiant-nzffa_marketplace-extension/wiki/Full-membership). The levies are:
 
 * Administration levy
 * Marketplace group levy.
