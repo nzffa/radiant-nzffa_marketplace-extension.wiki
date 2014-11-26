@@ -1,4 +1,4 @@
-Readers can choose to become Full members.
+Readers can choose to become Full members or [casual members](https://github.com/nzffa/radiant-nzffa_marketplace-extension/wiki/Casual-membership).
 
 Full membership is levied as:
 
@@ -12,9 +12,12 @@ Optional levies include:
 * Secondary branches
 * Action groups
 * Marketplace
-Branches might be regionally based whereas Action groups topic based. The reader can join as many Branches and Action groups as they choose and each has its own levy. The Marketplace group allows the Reader to advertise their services. For an example see http://www.nzffa.org.nz/specialty-timber-market/marketplace/
+
+"Branches" might be regionally based whereas "Action groups" might be topic based. The reader can join as many Branches and Action groups as they choose and each has its own levy. The Marketplace group allows the Reader to advertise their services. For an example see http://www.nzffa.org.nz/specialty-timber-market/marketplace/
 
 A "Research contribution" option can also be selected and a donation made.
+
+A form provides options to choose and the Reader can pay online. Administration can also create the subscription in the backend.
 
 ## Special cases
 
