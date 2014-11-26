@@ -2,15 +2,15 @@ Readers can choose to become Full members.
 
 Full membership is levied as:
 
-*Administration levy
-*Variable levy (option to pay more based on ability)
-*Magazine levy
-*Primary branch levy.
+* Administration levy
+* Variable levy (option to pay more based on ability)
+* Magazine levy
+* Primary branch levy.
 Optional levies include:
 
-*Secondary branches
-*Action groups
-*Marketplace
+* Secondary branches
+* Action groups
+* Marketplace
 Branches might be regionally based whereas Action groups topic based. The reader can join as many Branches and Action groups as they choose and each has its own levy. The Marketplace group allows the Reader to advertise their services. For an example see http://www.nzffa.org.nz/specialty-timber-market/marketplace/
 
 A "Research contribution" option can also be selected and a donation made.
