@@ -1,4 +1,7 @@
-Casual membership includes subscription to the magazine only or subscribing to the "Marketplace" group.
+Casual membership can be either:
+
+1. A subscription to the magazine, or 
+2. A subscription to the "Marketplace" group.
 
 ## Magazine subscription
 
