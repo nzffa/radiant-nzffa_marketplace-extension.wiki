@@ -6,6 +6,7 @@ Full membership is levied as:
 * Variable levy (option to pay more based on ability)
 * Magazine levy
 * Primary branch levy.
+
 Optional levies include:
 
 * Secondary branches
