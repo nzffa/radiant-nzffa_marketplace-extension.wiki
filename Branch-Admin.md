@@ -1,3 +1,1 @@
-"Branch Admin" gives Group secretaries front end login access to an editable directory of Group members. Spreadsheets of current and past group members can be downloaded. Secretaries also have access to an email list of active and past group members.
-
-"Secretary" is a Readers group created by Administration. Administrators are created within Radiant for back end access.
+"Branch Admin" gives each Group secretary front end login access to an editable directory of Group members. Spreadsheets of current and past group members can be downloaded. Secretaries also have access to an email list of active and past group members. For secretary access a reader needs to be subscribed to the group and also be allocated the Secretary group by an Administrator. "Secretary" is a Readers group. Administrators are created within Radiant for back end access.
