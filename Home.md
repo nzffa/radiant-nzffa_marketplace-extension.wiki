@@ -13,4 +13,4 @@ Renewal notices are generated in bulk as pdfs or can be generated individually f
 
 Categories of membership
 
-Two primary membership types exist, Full membership and Casual membership.
+Two primary membership types exist, [Full membership](https://github.com/nzffa/radiant-nzffa_marketplace-extension/wiki/Full-membership) and [Casual membership](https://github.com/nzffa/radiant-nzffa_marketplace-extension/wiki/Casual-membership).
