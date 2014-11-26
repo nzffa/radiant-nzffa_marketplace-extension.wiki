@@ -1,5 +1,4 @@
 Welcome to the radiant-nzffa_marketplace-extension wiki!
-Welcome to the nzffa wiki!
 
 This extension provides paid subscriptions to Reader groups in Radiant CMS.
 
