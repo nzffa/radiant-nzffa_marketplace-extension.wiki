@@ -1,4 +1,4 @@
-The marketplace is a directory of "Company listings" that are reader updateable and also "Adverts" which feature photographs and text describing the product advertised. Adverts expire two months after creation but can be renewed by the Reader. A reminder to renew is emailed to the Reader prior to the Advert expiring.
+The marketplace is a searchable web directory of "Company listings" that are reader updateable and also "Adverts" which feature photographs and text describing the product advertised. Adverts expire two months after creation but can be renewed by the Reader. A reminder to renew is emailed to the Reader prior to the Advert expiring.
 
 The directory is searchable using keywords.
 
